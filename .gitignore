@@ -1,0 +1,20 @@
+# Logs
+*.log
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
+dist/
+build/
+.env
+
+# Docker
+data/
